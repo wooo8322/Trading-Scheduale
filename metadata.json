@@ -1,0 +1,6 @@
+{
+  "name": "盘口时序台 - 全球金融市场北京时间开盘仪表盘",
+  "description": "对应当前北京时间的全球金融盘口实时开盘状态仪表盘，精细至上海黄金夜盘、上期所贵金属/有色/黑色夜盘、A股、港股、伦敦金银及美股盘前盘后。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
